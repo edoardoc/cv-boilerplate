@@ -128,16 +128,16 @@ skills:
 
 projects:
   - title: Rport (RealVNC)
-    url: https://github.com/realvnc/rport
+    url: https://github.com/openrport/openrport
     description:
       - "Enhanced Go backend and Vue3 frontend: API upgrades, new endpoint features, unit testing, database migrations, and GitHub Actions CI/CD."
       - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
   - title: Messenger Chatbot Template
-    url: https://github.com/edoardoc/chatbot-template
+    # url: https://github.com/edoardoc/chatbot-template
     description:
       - "Developed a Facebook Messenger chatbot MVP using Node.js for bots, Go (gRPC) for backend services, and PostgreSQL; containerized with Docker for rapid deployment across two clients."
   - title: Classified Ads Flutter App
-    url: https://github.com/edoardoc/classified-ads-flutter
+    # url: https://github.com/edoardoc/classified-ads-flutter
     description:
       - "Built a cross-platform mobile application in Flutter from Figma specifications, delivering native UX on iOS and Android with offline caching support."
 
