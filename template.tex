@@ -58,18 +58,19 @@ $endif$
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0.4pt}
 % Static footer quote to avoid runtime loading issues
-\fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}
+\fancyfoot[C]{\scriptsize\textit{``The best line of code is the one you don’t write. - Paul Hegarty''}}
 % Ensure “plain” pagestyle (used by some LaTeX elements) also shows the footer.
 \fancypagestyle{plain}{%
   \fancyhf{}%
   \renewcommand{\headrulewidth}{0pt}%
   \renewcommand{\footrulewidth}{0.4pt}%
-  \fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}%
+  \fancyfoot[C]{\scriptsize\textit{``The best line of code is the one you don’t write. - Paul Hegarty''}}%
 }
 
 % PDF SETUP
 %--------------------------------
 \usepackage{hyperref}
+\usepackage{needspace}
 \hypersetup
 {
   pdfauthor={$name$},
@@ -132,23 +133,20 @@ $endif$
 $if(skills.cloud)$\textbf{Cloud:} $for(skills.cloud)$$skills.cloud$$sep$, $endfor$\\[6pt]$endif$
 
 % \vfill
-
-\vspace{25pt}
-
 \section*{Experience}
 \noindent
 $for(experience)$
+\Needspace*{8\baselineskip}  % adjust 8 as needed
 \par\noindent
-\begin{samepage}
-\noindent\textbf{$experience.employer$}\hfill {\small $experience.years$}\\
-\noindent\emph{$experience.job$}\\[-2pt]
+\noindent\emph{\large $experience.job$}
+\noindent\textbf{\small $experience.employer$}\hfill {\small $experience.years$}\\
   \begin{itemize}
   $for(experience.description)$
     \item $experience.description$
+    \vspace{4pt}
   $endfor$
   \end{itemize}
   \vspace{8pt}
-\end{samepage}
 $endfor$
 
 \clearpage
