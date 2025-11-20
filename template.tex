@@ -12,26 +12,8 @@
 % Do not indent paragraphs
 \setlength\parindent{0in}
 
-% Enable multicolumns
-\usepackage{multicol}
-\setlength{\columnsep}{-3.5cm}
-
 % Suppress page numbers
 \pagenumbering{gobble}
-
-% Header & Footer
-\usepackage{fancyhdr}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\textbf{$name$}}
-\fancyhead[R]{\small%
-  $for(address)$$address$$sep$ · $endfor$%
-  · $phone$%
-  $if(urls)$ · $for(urls)$\href{http://$urls$}{$urls$}$sep$ · $endfor$$endif$%
-}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0.4pt}
-\fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}
 
 % Language setup for XeLaTeX
 %--------------------------------
@@ -54,13 +36,6 @@ $endif$
 ]{Raleway-Medium}
 % (Removed SKILL CLOUD macros)
 
-% MARGIN NOTES
-%--------------------------------
-\usepackage{marginnote}
-\newcommand{\note}[1]{\marginnote{\scriptsize #1}}
-\renewcommand*{\raggedleftmarginnote}{}
-\reversemarginpar
-
 % HEADINGS
 %--------------------------------
 \usepackage{sectsty}
@@ -69,6 +44,28 @@ $endif$
 \sectionfont{\rmfamily\mdseries}
 \subsectionfont{\rmfamily\mdseries\scshape\normalsize}
 \subsubsectionfont{\rmfamily\bfseries\upshape\normalsize}
+
+% LISTS
+%--------------------------------
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=2pt, parsep=0pt}
+
+% HEADER / FOOTER
+%--------------------------------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+% Static footer quote to avoid runtime loading issues
+\fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}
+% Ensure “plain” pagestyle (used by some LaTeX elements) also shows the footer.
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0.4pt}%
+  \fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}%
+}
 
 % PDF SETUP
 %--------------------------------
@@ -90,45 +87,37 @@ $endif$
 % DOCUMENT
 %--------------------------------
 \begin{document}
+\pagestyle{fancy}
+\thispagestyle{fancy}
 
-{\LARGE $name$}\\[.2cm]
+{\LARGE $name$}\\[.1cm]
 
-$if(urls)$
-\begin{multicols}{2}
-$endif$
+\vspace{.3cm}
 
-$for(address)$
-$address$\\
-$endfor$
-
-\vspace{-10pt}
-
+\begin{minipage}[t]{0.48\linewidth}
+$for(address)$$address$\\$endfor$
 $phone$\\
-\href{mailto:$email$}{$email$}\\
-
-
+\href{mailto:$email$}{$email$}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
 $if(urls)$
-\columnbreak
-
-$for(urls)$
-\href{http://$urls$}{$urls$}\\
-$endfor$
-\end{multicols}
+\raggedleft
+$for(urls)$\href{http://$urls$}{$urls$}\\$endfor$
 $endif$
+\end{minipage}
 
-\vspace{30pt}
+\vspace{20pt}
 
 $if(intro)$
-{$intro$}\\[.2cm]
+{\small $intro$}\\[.3cm]
 $endif$
 
 
 % optional spoken languages section
 $if(spoken_languages)$
-\section*{Spoken Languages}
-\noindent
-$for(spoken_languages)$$spoken_languages$$sep$, $endfor$
-\vspace{20pt}
+\textbf{Spoken Languages:} $for(spoken_languages)$$spoken_languages$$sep$, $endfor$
+\vspace{10pt}
 $endif$
 
 
@@ -139,7 +128,8 @@ $endif$
 \textbf{Databases:} $for(skills.databases)$$skills.databases$$sep$, $endfor$\\[6pt]
 \textbf{APIs:} $for(skills.apis)$$skills.apis$$sep$, $endfor$\\[6pt]
 \textbf{Tools:} $for(skills.tools)$$skills.tools$$sep$, $endfor$\\[6pt]
-\textbf{Platforms:} $for(skills.platforms)$$skills.platforms$$sep$, $endfor$
+\textbf{Platforms:} $for(skills.platforms)$$skills.platforms$$sep$, $endfor$\\[6pt]
+$if(skills.cloud)$\textbf{Cloud:} $for(skills.cloud)$$skills.cloud$$sep$, $endfor$\\[6pt]$endif$
 
 % \vfill
 
@@ -148,19 +138,41 @@ $endif$
 \section*{Experience}
 \noindent
 $for(experience)$
-\note{$experience.years$}\textsc{$experience.employer$}\\
-  \emph{$experience.job$}\\
+\par\noindent
+\begin{samepage}
+\noindent\textbf{$experience.employer$}\hfill {\small $experience.years$}\\
+\noindent\emph{$experience.job$}\\[-2pt]
+  \begin{itemize}
   $for(experience.description)$
-    $experience.description$\\
-  $endfor$\\[.2cm]
+    \item $experience.description$
+  $endfor$
+  \end{itemize}
+  \vspace{8pt}
+\end{samepage}
 $endfor$
+
+\clearpage
+
+$if(projects)$
+\section*{Projects}
+\noindent
+$for(projects)$
+  \textbf{$projects.title$}$if(projects.url)$ — \href{$projects.url$}{$projects.url$}$endif$\\[-2pt]
+  \begin{itemize}
+  $for(projects.description)$
+    \item $projects.description$
+  $endfor$
+  \end{itemize}
+  \vspace{8pt}
+$endfor$
+$endif$
 
 $if(education)$
 \section*{Education}
 \noindent
 $for(education)$
-  \textbf{$education.year$}\quad \textbf{$education.subject$}$if(education.degree)$, $education.degree$$endif$\\
-  \emph{$education.institute$}$if(education.city)$, $education.city$$endif$\\[.2cm]
+  \textbf{$education.year$}\\
+  \textbf{$education.subject$}$if(education.degree)$, $education.degree$$endif$ — \emph{$education.institute$}$if(education.city)$, $education.city$$endif$\\[.2cm]
 $endfor$
 $endif$
 

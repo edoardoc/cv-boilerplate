@@ -1,0 +1,5 @@
+Code is like humor. When you have to explain it, it’s bad. - Cory House
+Code should explain itself faster than you can. - ChatGPT
+Good design is as little design as possible. - Dieter Rams
+The best line of code is the one you don’t write. - Paul Hegarty
+The line of code that is the most elegant, has by far the least bugs, is the easiest to write, is the easiest for someone else reading your code to understand, that line of code? is the code you never write. - Paul Hegarty
