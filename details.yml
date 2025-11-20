@@ -14,7 +14,7 @@ intro: |
   Software Engineer with 20+ years of hands-on experience architecting and building scalable server-side systems.
   Deep expertise in Go, Java, and cloud-native microservices, with strong background in remote management (Rport) and e-learning analytics.
   Proven ability to drive end-to-end development: from CI/CD pipelines to production deployment and monitoring.
-  Passionate about automation, open-source collaboration, and delivering measurable business impact.
+  Passionate about automation, open-source collaboration, and building mobile experiences.
 
 experience:
   - years: May 2024--Jul 2025
@@ -23,23 +23,24 @@ experience:
     description:
       - "Implemented lab-specific/configuration permissions, type-filtered permission levels and Rego payload builders so Auth0 roles map cleanly to organizational functions across proto contracts, Go services and Vue BFF endpoints"
       - "Ran Google Cloud microservices with Pub/Sub pipelines powering RBAC and organization workflows, coordinating contracts, gRPC services and Vue integrations"
+      - "Benchmarked PostgreSQL JSONB vs relational schemas to persist lab/organization hierarchies, informing how permissions and settings APIs store and query nested data"
       - "Delivered organization domain features end to end: function/profile group CRUD, function view/delete UX, organization picture support and care provider update workflows synchronising contracts, gRPC services and front end integrations"
-      - "Boosted developer productivity with local authorization middleware, OPA WASM sandbox spikes plus PostgreSQL logging, seeding and benchmarking improvements that keep authorization testing deterministic"
-      - "During a 4-month Biostrand engagement on AWS microservices, rolled out a reusable Go scaffold with shared testing package, AWS OIDC/SAML Super Admin services, containerised protobuf generation and CI linting/containerisation upgrades with paired runbooks/workshops"
+      - "Benchmarked OPA decision paths via WASM bundles, embedded Rego/server execution and gRPC hooks, folding ~3x WASM gains into local auth middleware with logging/seeding for validation"
+      - "During a 4-month Biostrand engagement on AWS microservices, rolled out a reusable Go scaffold with shared testing package, AWS OIDC/SAML Super Admin services, containerised protobuf generation and CI linting/containerisation upgrades"
   - years: Oct 2022--Jul 2023
     employer: RealVNC
     job: Full Stack Software Engineer
     description:
       - "Developed a Go backend and Vue3 frontend of Rport, open source remote management solution: various API upgrades and new endpoint features; unit testing; code reviews; database migrations; Github actions builds and testing; OpenAPI documentation"
       - "Developed Windows signed MSI client installation package, with upgrade and uninstall simulations"
-      - "Participated in the design and development of the project's SaaS architecture. Actively engaged in various meetings and collaborated with cross-functional teams throughout the process"
+      - "Participated in the design and development of the project's SaaS architecture, contributing to key technical decisions alongside cross-functional teams"
   - years: Aug 2021--Aug 2022
     employer: Learnlight
     job: Senior Software Engineer
     description:
-      - "Responsible for development, testing and maintenance of a db sync procedure (PostgreSQL with RLS)"
-      - "Responsibility of a b2b analytics application for the e-learning managers, it was written in Node.js (Typescript + Javascript) querying a PostgreSQL RLS backend in GraphQL - responding to business and stakeholders requests, overlooking deployments (Jenkins), developing and deploying new features"
-      - "Engineered a cloud native version of the entire stack, providing a secure sandbox environment for development of new features, slow queries search and performance testing"
+      - "Responsible for development, testing and maintenance of db sync procedures (PostgreSQL with RLS)"
+      - "Responsible for a b2b analytics application for e-learning managers, written in Node.js (Typescript + Javascript) querying a PostgreSQL RLS backend via GraphQL - responding to business and stakeholder requests, overseeing deployments (Jenkins), developing and deploying new features"
+      - "Engineered a cloud native version of the stack, providing a secure sandbox for feature development, slow query analysis and performance testing"
   - years: Jan 2019--May 2021
     employer: Freelance
     job: Full Stack Mobile Engineer
