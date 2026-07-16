@@ -2,7 +2,7 @@
 
 TEX = pandoc
 src = template.tex details.yml
-FLAGS = --pdf-engine=xelatex
+FLAGS = --from=markdown --pdf-engine=xelatex
 
 # Define the image name
 IMAGE = cv-builder
@@ -14,7 +14,7 @@ WATCH_FILES = $(src) $(wildcard *.tex)
 
 # build the output PDF directly on the host (if pandoc is installed)
 output.pdf : $(src)
-	$(TEX) $(filter-out $<,$^ ) -o $@ --template=$< $(FLAGS) --verbose
+	$(TEX) $(filter-out $<,$^ ) -o $@ --template=$< $(FLAGS)
 
 clean : ## clean generated files
 	rm -f output.pdf
@@ -26,12 +26,12 @@ docker: docker-image ## build output.pdf
 	@echo "Running pandoc in Docker..."
 	docker run --rm \
 	-v "$(CURDIR):/data" -w /data $(IMAGE) \
-	--template=/data/template.tex $(FLAGS) --verbose -o /data/output.pdf details.yml
+	--template=/data/template.tex $(FLAGS) -o /data/output.pdf details.yml
 
 watch: docker-image ## Continously build output.pdf
 	@echo "Starting watch mode for files: $(WATCH_FILES)"
 	@echo "Press Ctrl+C to stop watching."
-	@ls $(WATCH_FILES) | entr -cs 'docker run --rm -v "$$(pwd):/data" -w /data $(IMAGE) --template=/data/template.tex $(FLAGS) --verbose -o /data/output.pdf details.yml && open output.pdf'
+	@ls $(WATCH_FILES) | entr -cs 'docker run --rm -v "$$(pwd):/data" -w /data $(IMAGE) --template=/data/template.tex $(FLAGS) -o /data/output.pdf details.yml && open output.pdf'
 
 help: ## Help command
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-30s\033[0m %s\n", $$1, $$2}'

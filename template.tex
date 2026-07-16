@@ -29,26 +29,42 @@ $endif$
 % \usepackage{xltxtra} % removed: not present in pandoc/latex image
 % converts LaTeX specials (quotes, dashes etc.) to Unicode
 \defaultfontfeatures{Mapping=tex-text}
-% Use the installed Raleway Medium font
+% Use the bundled Raleway Medium font
 \setmainfont[
-  Path=/usr/share/fonts/truetype/raleway/,
+  Path=fonts/,
   Extension=.ttf,
 ]{Raleway-Medium}
 % (Removed SKILL CLOUD macros)
 
 % HEADINGS
 %--------------------------------
-\usepackage{sectsty}
-% Removed ulem: not needed
-% \usepackage[normalem]{ulem}  % removed: not needed
-\sectionfont{\rmfamily\mdseries}
-\subsectionfont{\rmfamily\mdseries\scshape\normalsize}
-\subsubsectionfont{\rmfamily\bfseries\upshape\normalsize}
+% Keep heading styling self-contained instead of depending on sectsty.
+\makeatletter
+\renewcommand\section{\@startsection {section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}%
+  {2.3ex \@plus .2ex}%
+  {\normalfont\Large\rmfamily\mdseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-3.25ex\@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\normalsize\rmfamily\mdseries\scshape}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-3.25ex\@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\normalsize\rmfamily\bfseries\upshape}}
+\makeatother
 
 % LISTS
 %--------------------------------
-\usepackage{enumitem}
-\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=2pt, parsep=0pt}
+\setlength{\leftmargini}{1.5em}
+\let\cvitemize\itemize
+\let\endcvitemize\enditemize
+\renewenvironment{itemize}{%
+  \cvitemize
+  \setlength{\topsep}{2pt}%
+  \setlength{\itemsep}{2pt}%
+  \setlength{\parsep}{0pt}%
+}{\endcvitemize}
 
 % HEADER / FOOTER
 %--------------------------------
@@ -70,7 +86,19 @@ $endif$
 % PDF SETUP
 %--------------------------------
 \usepackage{hyperref}
-\usepackage{needspace}
+\makeatletter
+\newcommand{\Needspace}{\@ifstar{\cvneedspace}{\cvneedspace}}
+\newcommand{\cvneedspace}[1]{%
+  \par
+  \begingroup
+    \dimen@=#1\relax
+    \advance\dimen@\pagetotal
+    \ifdim\dimen@>\pagegoal
+      \newpage
+    \fi
+  \endgroup
+}
+\makeatother
 \hypersetup
 {
   pdfauthor={$name$},

@@ -11,10 +11,9 @@ urls:
   - linkedin.com/in/edoardoc
 
 intro: |
-  Software Engineer with 20+ years of hands-on experience architecting and building scalable server-side systems
-  Deep expertise in Go, PostgreSQL, and cloud-native distributed systems
-  Proven ability to drive end-to-end development: from CI/CD pipelines to production deployment and monitoring
-  Passionate about automation, open-source collaboration, and building mobile experiences
+  Senior Software Engineer specialising in Go, PostgreSQL, and cloud-native distributed systems, with broad hands-on experience across backend and mobile development
+  I have designed and delivered complex products spanning multiple languages, frameworks, and platforms, from architecture and data modelling through CI/CD, deployment, and production monitoring
+  I learn quickly, enjoy understanding how systems really work, and like building useful software with people who care about what they are making
 
 experience:
   - years: May 2024--Jul 2025
@@ -61,11 +60,11 @@ experience:
     description:
       - "Designed and maintained a classified media platform with a proprietary payment system and image caching infrastructure, serving 900,000 monthly users (~50M page views)"
       - "Designed and implemented an in-application PostgreSQL replication system supporting more than 200,000 concurrent sessions"
-  - years: 1997--2005
-    employer: Various Clients
-    job: Software Engineer / IT Consultant
-    description:
-      - "Consulted on CRM/OMS development for the pharmaceutical field and delivered e-commerce Java web application frameworks with custom ER database designs."
+  # - years: 1997--2005
+  #   employer: Various Clients
+  #   job: Software Engineer / IT Consultant
+  #   description:
+  #     - "Consulted on CRM/OMS development for the pharmaceutical field and delivered e-commerce Java web application frameworks with custom ER database designs."
 
 education:
   - year: 1993--1996
