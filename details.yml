@@ -127,6 +127,16 @@ skills:
     - Microservices architectures
 
 projects:
+  - title: Botify
+    url: https://www.500nits.com
+    description:
+      - "Built a self-hosted TypeScript bridge between Telegram and repository-based AI agents, preserving access to project files, instructions, tools and working directories."
+      - "Implemented persistent per-chat sessions, multimodal input, local Whisper transcription, PostgreSQL-backed memory, deployment controls and extensible transport and AI-provider boundaries."
+  - title: Doodle Tag — Collaborative Drawing
+    url: https://doodletag.500nits.com
+    description:
+      - "Built and released a Flutter collaborative drawing app for iOS and Android, using local Wi-Fi discovery and peer-to-peer synchronization without accounts or a remote server."
+      - "Implemented concurrent drawing, independent undo histories, pan and zoom, event replay, high-resolution PNG export, MP4 rendering, custom drawing tools, automated testing and store deployment."
   - title: Rport (RealVNC)
     url: https://github.com/openrport/openrport
     description:
