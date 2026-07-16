@@ -12,7 +12,7 @@ urls:
 
 intro: |
   Software Engineer with 20+ years of hands-on experience architecting and building scalable server-side systems
-  Deep expertise in Go, PostgreSQL, and cloud-native distributed systems 
+  Deep expertise in Go, PostgreSQL, and cloud-native distributed systems
   Proven ability to drive end-to-end development: from CI/CD pipelines to production deployment and monitoring
   Passionate about automation, open-source collaboration, and building mobile experiences
 
@@ -40,12 +40,12 @@ experience:
     description:
       - "Developed and maintained PostgreSQL PL/pgSQL synchronization procedures with Row-Level Security (RLS), exposing database functionality through PostGraphile APIs"
       - "Developed a B2B analytics platform for e-learning managers using Node.js, GraphQL and PostgreSQL RLS, delivering new features, managing Jenkins deployments and collaborating with business stakeholders"
-      - "Built a cloud native version of the stack, providing a secure sandbox for feature development, slow query analysis and performance testing"
+      - "Built a cloud-native version of the stack, providing a secure sandbox for feature development, slow-query analysis and performance testing"
   - years: Jan 2019--May 2021
     employer: Freelance
     job: Full Stack Mobile Engineer
     description:
-      - "Developed a Facebook messenger chatbot MVP template, using Node.js (for the bots), Go (for the data layer with gRPC) and PostgreSQL - all containerised (Docker) - this was applied to two clients"
+      - "Developed a Facebook Messenger chatbot MVP template using Node.js bots, Go (gRPC) and PostgreSQL, containerized with Docker and deployed for two clients"
       - "Developed a classified ads Flutter mobile app, Figma specs, native look and feel: iOS and Android"
       - "Designed and developed an iOS Twitter client in Objective C, caching of Twitter API and a Go server architecture to receive remote logging from the devices"
   - years: Jul 2012--Dec 2018
@@ -59,8 +59,8 @@ experience:
     employer: PortaPortese
     job: Full Stack Software Engineer
     description:
-      - "Designed, created and maintained a classified media portal, a Java Web Application with proprietary payment system, image server with caching, pre-cloud era running on 2 front end servers + 3 back end servers for a web application serving 900.000 unique visitors per month (~ 50M page views)"
-      - "Developed an in-application PostgreSQL db replication system to achieve 200.000+ simultaneous sessions"
+      - "Designed and maintained a classified media platform with a proprietary payment system and image caching infrastructure, serving 900,000 monthly users (~50M page views)"
+      - "Designed and implemented an in-application PostgreSQL replication system supporting more than 200,000 concurrent sessions"
   - years: 1997--2005
     employer: Various Clients
     job: Software Engineer / IT Consultant
@@ -88,7 +88,7 @@ skills:
     - Dart
     - JavaScript/TypeScript
   frameworks:
-    - Vue3
+    - Vue 3
     - React Native
     - Flutter
     - Node.js
@@ -130,7 +130,7 @@ projects:
   - title: Rport (RealVNC)
     url: https://github.com/openrport/openrport
     description:
-      - "Enhanced Go backend and Vue3 frontend: API upgrades, new endpoint features, unit testing, database migrations, and GitHub Actions CI/CD."
+      - "Enhanced the Go backend and Vue 3 frontend through API upgrades, new endpoint features, unit testing, database migrations and GitHub Actions CI/CD."
       - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
   - title: Messenger Chatbot Template
     # url: https://github.com/edoardoc/chatbot-template
