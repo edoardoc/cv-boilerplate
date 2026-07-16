@@ -11,41 +11,41 @@ urls:
   - linkedin.com/in/edoardoc
 
 intro: |
-  Software Engineer with 20+ years of hands-on experience architecting and building scalable server-side systems.
-  Deep expertise in Go, Java, and cloud-native microservices, with strong background in remote management (Rport) and e-learning analytics.
-  Proven ability to drive end-to-end development: from CI/CD pipelines to production deployment and monitoring.
-  Passionate about automation, open-source collaboration, and building mobile experiences.
+  Software Engineer with 20+ years of hands-on experience architecting and building scalable server-side systems
+  Deep expertise in Go, PostgreSQL, and cloud-native distributed systems
+  Proven ability to drive end-to-end development: from CI/CD pipelines to production deployment and monitoring
+  Passionate about automation, open-source collaboration, and building mobile experiences
 
 experience:
   - years: May 2024--Jul 2025
-    employer: Cegeka (Biostrand and Nexuzhealth)
+    employer: Cegeka
     job: Senior Golang Engineer
     description:
-      - "Implemented lab-specific/configuration permissions, type-filtered permission levels and Rego payload builders so Auth0 roles map cleanly to organizational functions across proto contracts, Go services and Vue BFF endpoints"
-      - "Ran Google Cloud microservices with Pub/Sub pipelines powering RBAC and organization workflows, coordinating contracts, gRPC services and Vue integrations"
-      - "Benchmarked PostgreSQL JSONB vs relational schemas to persist lab/organization hierarchies, informing how permissions and settings APIs store and query nested data"
-      - "Delivered organization domain features end to end: function/profile group CRUD, function view/delete UX, organization picture support and care provider update workflows synchronising contracts, gRPC services and front end integrations"
-      - "Benchmarked OPA decision paths via WASM bundles, embedded Rego/server execution and gRPC hooks, folding ~3x WASM gains into local auth middleware with logging/seeding for validation"
-      - "During a 4-month Biostrand engagement on AWS microservices, rolled out a reusable Go scaffold with shared testing package, AWS OIDC/SAML Super Admin services, containerised protobuf generation and CI linting/containerisation upgrades"
+      - "Designed PostgreSQL data models and implemented fine-grained authorization models and Rego payload builders, enabling Auth0 roles to map consistently to organizational functions through protobuf contracts"
+      - "Developed Google Cloud microservices and Pub/Sub pipelines powering RBAC and organizational workflows across gRPC services and Vue frontends"
+      - "Evaluated PostgreSQL JSONB and relational modeling approaches to guide the design of hierarchical data models for authorization and organizational management"
+      - "Implemented end-to-end organization management features including profile and function group CRUD, organization media support and care provider workflows across gRPC services and Vue frontends"
+      - "Designed and implemented a WASM-based OPA authorization middleware after benchmarking multiple execution models, achieving ~3× faster policy evaluation"
+      - "During a four-month client engagement with Biostrand, developed a reusable Go microservice scaffold with shared testing utilities, AWS OIDC/SAML Super Admin services, containerized protobuf generation and improved CI pipelines"
   - years: Oct 2022--Jul 2023
     employer: RealVNC
     job: Full Stack Software Engineer
     description:
-      - "Developed a Go backend and Vue3 frontend of Rport, open source remote management solution: various API upgrades and new endpoint features; unit testing; code reviews; database migrations; Github actions builds and testing; OpenAPI documentation"
-      - "Developed Windows signed MSI client installation package, with upgrade and uninstall simulations"
-      - "Participated in the design and development of the project's SaaS architecture, contributing to key technical decisions alongside cross-functional teams"
+      - "Developed the Go backend and Vue 3 frontend of the open-source Rport remote management platform, delivering API enhancements, database migrations, OpenAPI documentation and GitHub Actions CI improvements"
+      - "Built a signed Windows MSI installer with upgrade, rollback and uninstall support"
+      - "Contributed to the design of the project's SaaS architecture, collaborating on key technical decisions across engineering teams"
   - years: Aug 2021--Aug 2022
     employer: Learnlight
     job: Senior Software Engineer
     description:
-      - "Responsible for development, testing and maintenance of db sync procedures (PostgreSQL with RLS)"
-      - "Responsible for a b2b analytics application for e-learning managers, written in Node.js (Typescript + Javascript) querying a PostgreSQL RLS backend via GraphQL - responding to business and stakeholder requests, overseeing deployments (Jenkins), developing and deploying new features"
-      - "Engineered a cloud native version of the stack, providing a secure sandbox for feature development, slow query analysis and performance testing"
+      - "Developed and maintained PostgreSQL PL/pgSQL synchronization procedures with Row-Level Security (RLS), exposing database functionality through PostGraphile APIs"
+      - "Developed a B2B analytics platform for e-learning managers using Node.js, GraphQL and PostgreSQL RLS, delivering new features, managing Jenkins deployments and collaborating with business stakeholders"
+      - "Built a cloud-native version of the stack, providing a secure sandbox for feature development, slow-query analysis and performance testing"
   - years: Jan 2019--May 2021
     employer: Freelance
     job: Full Stack Mobile Engineer
     description:
-      - "Coded a Facebook messenger chatbot MVP template, using Node.js (for the BOT’s), golang (for the data layer with gRPC) and PostgreSQL - all containerised (Docker) - this was applied to two clients"
+      - "Developed a Facebook Messenger chatbot MVP template using Node.js bots, Go (gRPC) and PostgreSQL, containerized with Docker and deployed for two clients"
       - "Developed a classified ads Flutter mobile app, Figma specs, native look and feel: iOS and Android"
       - "Designed and developed an iOS Twitter client in Objective C, caching of Twitter API and a Go server architecture to receive remote logging from the devices"
   - years: Jul 2012--Dec 2018
@@ -53,14 +53,14 @@ experience:
     job: Backend Software Engineer
     description:
       - "Managed 20+ data integration partners with a data exchange framework written in Go and Java"
-      - "API layer in JAX-WS serving: websites, mobile apps and data integration partners (REST + SOAP)"
+      - "Developed a JAX-WS API layer serving websites, mobile applications and integration partners through REST and SOAP services"
       - "Implemented a Docker architecture for a legacy backend, breaking it down into containers and reducing maintenance costs by up to 50%"
   - years: 2006--2011
     employer: PortaPortese
     job: Full Stack Software Engineer
     description:
-      - "Designed, created and maintained a classified media portal, a Java Web Application with proprietary payment system, image server with caching, pre-cloud era running on 2 front end servers + 3 back end servers for a web application serving 900.000 unique visitors per month (~ 50M page views)"
-      - "Coded an in-application PostgreSQL db replication system to achieve 200.000+ simultaneous sessions"
+      - "Designed and maintained a classified media platform with a proprietary payment system and image caching infrastructure, serving 900,000 monthly users (~50M page views)"
+      - "Designed and implemented an in-application PostgreSQL replication system supporting more than 200,000 concurrent sessions"
   - years: 1997--2005
     employer: Various Clients
     job: Software Engineer / IT Consultant
@@ -88,7 +88,7 @@ skills:
     - Dart
     - JavaScript/TypeScript
   frameworks:
-    - Vue3
+    - Vue 3
     - React Native
     - Flutter
     - Node.js
@@ -127,10 +127,20 @@ skills:
     - Microservices architectures
 
 projects:
+  - title: Botify
+    url: https://www.500nits.com
+    description:
+      - "Built a self-hosted TypeScript bridge between Telegram and repository-based AI agents, preserving access to project files, instructions, tools and working directories."
+      - "Implemented persistent per-chat sessions, multimodal input, local Whisper transcription, PostgreSQL-backed memory, deployment controls and extensible transport and AI-provider boundaries."
+  - title: Doodle Tag — Collaborative Drawing
+    url: https://doodletag.500nits.com
+    description:
+      - "Built and released a Flutter collaborative drawing app for iOS and Android, using local Wi-Fi discovery and peer-to-peer synchronization without accounts or a remote server."
+      - "Implemented concurrent drawing, independent undo histories, pan and zoom, event replay, high-resolution PNG export, MP4 rendering, custom drawing tools, automated testing and store deployment."
   - title: Rport (RealVNC)
     url: https://github.com/openrport/openrport
     description:
-      - "Enhanced Go backend and Vue3 frontend: API upgrades, new endpoint features, unit testing, database migrations, and GitHub Actions CI/CD."
+      - "Enhanced the Go backend and Vue 3 frontend through API upgrades, new endpoint features, unit testing, database migrations and GitHub Actions CI/CD."
       - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
   - title: Messenger Chatbot Template
     # url: https://github.com/edoardoc/chatbot-template
