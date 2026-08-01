@@ -10,92 +10,149 @@ urls:
   - stackoverflow.com/users/436085/edoardo
   - linkedin.com/in/edoardoc
 
-intro: "Software Engineer with 20+ years experience specialising in server side stacks"
+intro: |
+  Senior Software Engineer specialising in Go, PostgreSQL, and cloud-native distributed systems, with broad hands-on experience across backend and mobile development
+  I have designed and delivered complex products spanning multiple languages, frameworks, and platforms, from architecture and data modelling through CI/CD, deployment, and production monitoring
+  I learn quickly, enjoy understanding how systems really work, and like building useful software with people who care about what they are making
 
 experience:
-  - years: 2022--2023
+  - years: May 2024--Jul 2025
+    employer: Cegeka
+    job: Senior Golang Engineer
+    description:
+      - "Designed PostgreSQL data models and implemented fine-grained authorization models and Rego payload builders, enabling Auth0 roles to map consistently to organizational functions through protobuf contracts"
+      - "Developed Google Cloud microservices and Pub/Sub pipelines powering RBAC and organizational workflows across gRPC services and Vue frontends"
+      - "Evaluated PostgreSQL JSONB and relational modeling approaches to guide the design of hierarchical data models for authorization and organizational management"
+      - "Implemented end-to-end organization management features including profile and function group CRUD, organization media support and care provider workflows across gRPC services and Vue frontends"
+      - "Designed and implemented a WASM-based OPA authorization middleware after benchmarking multiple execution models, achieving ~3× faster policy evaluation"
+      - "During a four-month client engagement with Biostrand, developed a reusable Go microservice scaffold with shared testing utilities, AWS OIDC/SAML Super Admin services, containerized protobuf generation and improved CI pipelines"
+  - years: Oct 2022--Jul 2023
     employer: RealVNC
     job: Full Stack Software Engineer
     description:
-      - "Developed a Go backend and Vue3 frontend of Rport, open source remote management solution: various API upgrades and new endpoint features; unit testing; code reviews; database migrations; Github actions builds and testing; OpenAPI documentation"
-      - "Developed Windows signed MSI client installation package, with upgrade and uninstall simulations"
-      - "Participated in the design and development of the project's SaaS architecture. Actively engaged in various meetings and collaborated with cross-functional teams throughout the process"
-  - years: 2021--2022
+      - "Developed the Go backend and Vue 3 frontend of the open-source Rport remote management platform, delivering API enhancements, database migrations, OpenAPI documentation and GitHub Actions CI improvements"
+      - "Built a signed Windows MSI installer with upgrade, rollback and uninstall support"
+      - "Contributed to the design of the project's SaaS architecture, collaborating on key technical decisions across engineering teams"
+  - years: Aug 2021--Aug 2022
     employer: Learnlight
     job: Senior Software Engineer
     description:
-      - "Responsible for development, testing and maintenance of a db sync procedure (PostgreSQL with RLS)"
-      - "Responsibility of a b2b analytics application for the e-learning managers, it was written in Node.js (Typescript + Javascript) querying a PostgreSQL RLS backend in GraphQL - responding to business and stakeholders requests, overlooking deployments (Jenkins), developing and deploying new features"
-      - "Engineered a cloud native version of the entire stack, providing a secure sandbox environment for development of new features, slow queries search and performance testing"
-  - years: 2019--2021
+      - "Developed and maintained PostgreSQL PL/pgSQL synchronization procedures with Row-Level Security (RLS), exposing database functionality through PostGraphile APIs"
+      - "Developed a B2B analytics platform for e-learning managers using Node.js, GraphQL and PostgreSQL RLS, delivering new features, managing Jenkins deployments and collaborating with business stakeholders"
+      - "Built a cloud-native version of the stack, providing a secure sandbox for feature development, slow-query analysis and performance testing"
+  - years: Jan 2019--May 2021
     employer: Freelance
     job: Full Stack Mobile Engineer
     description:
-      - "Coded a Facebook messenger chatbot MVP template, using Node.js (for the BOT’s), golang (for the data layer with gRPC) and PostgreSQL - all containerised (Docker) - this was applied to two clients"
+      - "Developed a Facebook Messenger chatbot MVP template using Node.js bots, Go (gRPC) and PostgreSQL, containerized with Docker and deployed for two clients"
       - "Developed a classified ads Flutter mobile app, Figma specs, native look and feel: iOS and Android"
       - "Designed and developed an iOS Twitter client in Objective C, caching of Twitter API and a Go server architecture to receive remote logging from the devices"
-  - years: 2012--2018
+  - years: Jul 2012--Dec 2018
     employer: PortaPortese
     job: Backend Software Engineer
     description:
       - "Managed 20+ data integration partners with a data exchange framework written in Go and Java"
-      - "API layer in JAX-WS serving: websites, mobile apps and data integration partners (REST + SOAP)"
+      - "Developed a JAX-WS API layer serving websites, mobile applications and integration partners through REST and SOAP services"
       - "Implemented a Docker architecture for a legacy backend, breaking it down into containers and reducing maintenance costs by up to 50%"
   - years: 2006--2011
     employer: PortaPortese
     job: Full Stack Software Engineer
     description:
-      - "Designed, created and maintained a classified media portal, a Java Web Application with proprietary payment system, image server with caching, pre-cloud era running on 2 front end servers + 3 back end servers for a web application serving 900.000 unique visitors per month (~ 50M page views)"
-      - "Coded an in-application PostgreSQL db replication system to achieve 200.000+ simultaneous sessions"
-  - years: 1997--2005
-    employer: various clients
-    job: Software Engineer, IT Consultant
-    description:
-      - "Responsible for the development of a CRM/OMS in the pharmaceutical field"
-      - "Developed various e-commerce Java web applications frameworks in Java, ER database design"
+      - "Designed and maintained a classified media platform with a proprietary payment system and image caching infrastructure, serving 900,000 monthly users (~50M page views)"
+      - "Designed and implemented an in-application PostgreSQL replication system supporting more than 200,000 concurrent sessions"
 
 education:
   - year: 1993--1996
     subject: Bachelor Degree in Computer Science and Automation Engineering
     institute: "\"La Sapienza\" University of Rome"
 
-languages:
+# Spoken (human) languages
+spoken_languages:
   - English (fluent)
-  - C
-  - C++
-  - Objective C
-  - Java
-  - Go
-  - Dart
-  - React Native
-  - Javascript
-  - SQL - Row Level Security
-  - Git
-  - Bash
-  - Xcode
-  - macOS
-  - Linux
-  - VS Code
-  - Docker
-  - Maven
-  - PostgreSQL
-  - MySQL
-  - SQLite
-  - Flutter
-  - Eclipse
-  - GraphQL
-  - PostGraphile
-  - XML
-  - JSON
-  - SOAP
-  - XSD
-  - WSDL
-  - WebSockets
-  - facebook Graph API
+  - Italian (native)
+
+# Technical skills
+skills:
+  languages:
+    - C
+    - C++
+    - Objective C
+    - Java
+    - Go
+    - Rust
+    - Dart
+    - JavaScript/TypeScript
+  frameworks:
+    - Vue 3
+    - React Native
+    - Flutter
+    - Node.js
+    - JAX-WS
+  databases:
+    - PostgreSQL (RLS)
+    - MySQL
+    - SQLite
+  apis:
+    - gRPC
+    - Protocol Buffers
+    - GraphQL
+    - PostGraphile
+    - REST
+    - WebSockets
+    - SOAP (WSDL, XSD)
+    - JSON
+    - XML
+  blockchain:
+    - Solana
+    - Anchor
+  tools:
+    - Docker
+    - Git
+    - Bash
+    - Jenkins
+    - Maven
+    - Xcode
+    - VS Code
+    - Eclipse
+  platforms:
+    - macOS
+    - Linux
+  cloud:
+    - AWS
+    - Google Cloud Platform
+    - Pub/Sub
+    - Microservices architectures
+
+projects:
+  - title: Botify
+    url: https://500nits.com/botify-agent
+    description:
+      - "Built a self-hosted TypeScript bridge between Telegram and repository-based AI agents, preserving access to project files, instructions, tools and working directories."
+      - "Implemented persistent per-chat sessions, multimodal input, local Whisper transcription, PostgreSQL-backed memory, deployment controls and extensible transport and AI-provider boundaries."
+  - title: Infinite Adventure
+    url: https://github.com/edoardoc/infinite-adventure
+    description:
+      - "Built an on-chain exploration and collection game on Solana as the final project of the Encode Club × Solana Rust Bootcamp (supported by the Solana Foundation, Q1 2025): a Rust/Anchor program generating the game map on the fly as players explore, with movement and item collection executed as on-chain transactions."
+      - "Built the accompanying TypeScript client: account initialization, transaction flow and live state readback of the growing map."
+  - title: Doodle Tag — Collaborative Drawing
+    url: https://doodletag.500nits.com
+    description:
+      - "Built and released a Flutter collaborative drawing app for iOS and Android, using local Wi-Fi discovery and peer-to-peer synchronization without accounts or a remote server."
+      - "Implemented concurrent drawing, independent undo histories, pan and zoom, event replay, high-resolution PNG export, MP4 rendering, custom drawing tools, automated testing and store deployment."
+  - title: Task for Spaces
+    url: https://task.500nits.com
+    description:
+      - "Built and shipped a native macOS menu-bar utility in Objective-C, accepted on the Mac App Store: attaches meaningful names to Mission Control Spaces and shows where you are at every switch."
+      - "Implemented stable Space identity tracking across Mission Control reorders, multi-display splash overlays, a sandboxed plain-text configuration format and opt-in launch-at-login."
+  - title: Rport (RealVNC)
+    url: https://github.com/openrport/openrport
+    description:
+      - "Enhanced the Go backend and Vue 3 frontend through API upgrades, new endpoint features, unit testing, database migrations and GitHub Actions CI/CD."
+      - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
 
 # Settings
-mainfont: "TeX Gyre Termes"
+mainfont: "Computer Modern Sans"
 fontsize: 10pt
 lang: british
-geometry: a4paper, left=35mm, right=35mm, top=51mm, bottom=17mm
+geometry: a4paper, left=15mm, right=20mm, top=25mm, bottom=15mm, marginparwidth=12mm, marginparsep=0mm
 ---
