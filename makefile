@@ -1,5 +1,7 @@
 # Makefile
 
+.DEFAULT_GOAL := output.pdf
+
 TEX = pandoc
 TEMPLATE = template.tex
 INPUT = details.yml

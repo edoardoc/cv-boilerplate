@@ -132,8 +132,8 @@ projects:
   - title: Infinite Adventure
     url: https://github.com/edoardoc/infinite-adventure
     description:
-      - "Built an on-chain exploration and collection game on Solana as the final project of the Encode Club × Solana Rust Bootcamp (supported by the Solana Foundation): a Rust/Anchor program generating the game map on the fly as players explore, with movement and item collection executed as on-chain transactions."
-      - "Wrote the TypeScript client driving the program end to end: account initialization, transaction flow and live state readback of the growing map."
+      - "Built an on-chain exploration and collection game on Solana as the final project of the Encode Club × Solana Rust Bootcamp (supported by the Solana Foundation, Q1 2025): a Rust/Anchor program generating the game map on the fly as players explore, with movement and item collection executed as on-chain transactions."
+      - "Built the accompanying TypeScript client: account initialization, transaction flow and live state readback of the growing map."
   - title: Doodle Tag — Collaborative Drawing
     url: https://doodletag.500nits.com
     description:
@@ -149,14 +149,6 @@ projects:
     description:
       - "Enhanced the Go backend and Vue 3 frontend through API upgrades, new endpoint features, unit testing, database migrations and GitHub Actions CI/CD."
       - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
-  - title: Messenger Chatbot Template
-    # url: https://github.com/edoardoc/chatbot-template
-    description:
-      - "Developed a Facebook Messenger chatbot MVP using Node.js for bots, Go (gRPC) for backend services, and PostgreSQL; containerized with Docker for rapid deployment across two clients."
-  - title: Classified Ads Flutter App
-    # url: https://github.com/edoardoc/classified-ads-flutter
-    description:
-      - "Built a cross-platform mobile application in Flutter from Figma specifications, delivering native UX on iOS and Android with offline caching support."
 
 # Settings
 mainfont: "Computer Modern Sans"
