@@ -1,175 +1,61 @@
 ---
 name: Edoardo Ceccarelli
-address:
-  - Athens
-  - Greece
+address: Athens, Greece
 phone: "+30 6948638319"
 email: ridleys@gmail.com
 urls:
+  - 500nits.com
   - github.com/edoardoc
-  - stackoverflow.com/users/436085/edoardo
   - linkedin.com/in/edoardoc
-
-intro: |
-  Senior Software Engineer specialising in Go, PostgreSQL, and cloud-native distributed systems, with broad hands-on
-  experience across backend and mobile development. I have designed and delivered complex products spanning multiple
-  languages, frameworks, and platforms, from architecture and data modelling through CI/CD, deployment, and production
-  monitoring. I learn quickly, enjoy understanding how systems really work, and like building useful software with people
-  who care about what they are making.
-
+intro: Senior Software Engineer with 20+ years of experience in backend and mobile development, now building MCP tooling and evaluations for AI coding agents. Core expertise in Go, PostgreSQL and cloud-native systems.
 experience:
   - years: Aug 2026--Present
     employer: micro1 (Realm)
-    job: AI Engineering Contractor - MCP / Agentic SWE
+    job: AI Engineering Contractor
     description:
-      - "Developed software engineering evaluation tasks for AI coding agents, translating real repository issues into reproducible challenges with reference solutions and automated grading"
-      - "Built Model Context Protocol (MCP) services and Docker environments exposing deployment state and policies, requiring agents to discover authoritative context through tools before implementing fixes"
-      - "Designed regression tests and behavioural verifiers; analysed agent rollouts and adversarial probes to calibrate difficulty, close grading gaps and prevent incomplete fixes from passing"
-      - "Created security-focused benchmarks covering authentication and trust boundaries, with tests that distinguish vulnerable behaviour from correct fixes while preserving legitimate functionality"
+      - Built MCP services and reproducible Docker environments for coding agents to discover deployment state and policies, then implement repository-level fixes.
+      - Developed agent evaluations with reference solutions, regression tests and automated grading; used adversarial probes to expose incomplete fixes and strengthen security benchmarks.
   - years: May 2024--Jul 2025
     employer: Cegeka
     job: Senior Golang Engineer
     description:
-      - "Designed PostgreSQL data models and implemented fine-grained authorization models and Rego payload builders, enabling Auth0 roles to map consistently to organizational functions through protobuf contracts"
-      - "Developed Google Cloud microservices and Pub/Sub pipelines powering RBAC and organizational workflows across gRPC services and Vue frontends"
-      - "Evaluated PostgreSQL JSONB and relational modeling approaches to guide the design of hierarchical data models for authorization and organizational management"
-      - "Implemented end-to-end organization management features including profile and function group CRUD, organization media support and care provider workflows across gRPC services and Vue frontends"
-      - "Designed and implemented a WASM-based OPA authorization middleware after benchmarking multiple execution models, achieving ~3× faster policy evaluation"
-      - "During a four-month client engagement with Biostrand, developed a reusable Go microservice scaffold with shared testing utilities, AWS OIDC/SAML Super Admin services, containerized protobuf generation and improved CI pipelines"
+      - Delivered Go microservices, PostgreSQL data models and Pub/Sub workflows on Google Cloud, integrating Auth0, gRPC and Vue frontends for fine-grained authorization.
+      - Designed WASM-based OPA middleware achieving ~3× faster policy evaluation; built reusable Go scaffolding, AWS identity services and CI tooling during a Biostrand engagement.
   - years: Oct 2022--Jul 2023
     employer: RealVNC
     job: Full Stack Software Engineer
     description:
-      - "Developed the Go backend and Vue 3 frontend of the open-source Rport remote management platform, delivering API enhancements, database migrations, OpenAPI documentation and GitHub Actions CI improvements"
-      - "Built a signed Windows MSI installer with upgrade, rollback and uninstall support"
-      - "Contributed to the design of the project’s SaaS architecture, collaborating on key technical decisions across engineering teams"
+      - Developed Rport's Go backend and Vue 3 frontend, delivering API features, database migrations, OpenAPI documentation and GitHub Actions CI; contributed to SaaS architecture and a signed Windows installer.
   - years: Aug 2021--Aug 2022
     employer: Learnlight
     job: Senior Software Engineer
     description:
-      - "Developed and maintained PostgreSQL PL/pgSQL synchronization procedures with Row-Level Security (RLS), exposing database functionality through PostGraphile APIs"
-      - "Developed a B2B analytics platform for e-learning managers using Node.js, GraphQL and PostgreSQL RLS, delivering new features, managing Jenkins deployments and collaborating with business stakeholders"
-      - "Built a cloud-native version of the stack, providing a secure sandbox for feature development, slow-query analysis and performance testing"
+      - Built PostgreSQL synchronization with Row-Level Security and a Node.js/GraphQL analytics platform; delivered features, managed Jenkins deployments and created a cloud-native testing environment.
   - years: Jan 2019--May 2021
     employer: Freelance
     job: Full Stack Mobile Engineer
     description:
-      - "Developed a Facebook Messenger chatbot MVP template using Node.js bots, Go (gRPC) and PostgreSQL, containerized with Docker and deployed for two clients"
-      - "Developed a classified ads Flutter mobile app, Figma specs, native look and feel: iOS and Android"
-      - "Designed and developed an iOS Twitter client in Objective C, caching of Twitter API and a Go server architecture to receive remote logging from the devices"
-  - years: Jul 2012--Dec 2018
+      - Built Flutter apps for iOS/Android and an Objective-C Twitter client; delivered a Dockerized chatbot stack using Node.js, Go/gRPC and PostgreSQL for two clients.
+  - years: 2006--Dec 2018
     employer: PortaPortese
-    job: Backend Software Engineer
+    job: Full Stack / Backend Software Engineer
     description:
-      - "Managed 20+ data integration partners with a data exchange framework written in Go and Java"
-      - "Developed a JAX-WS API layer serving websites, mobile applications and integration partners through REST and SOAP services"
-      - "Implemented a Docker architecture for a legacy backend, breaking it down into containers and reducing maintenance costs by up to 50%"
-  - years: 2006--2011
-    employer: PortaPortese
-    job: Full Stack Software Engineer
-    description:
-      - "Designed and maintained a classified media platform with a proprietary payment system and image caching infrastructure, serving 900,000 monthly users (~50M page views)"
-      - "Designed and implemented an in-application PostgreSQL replication system supporting more than 200,000 concurrent sessions"
-
+      - Built a classified media platform serving 900,000 monthly users (~50M page views) and PostgreSQL replication supporting 200,000+ concurrent sessions.
+      - Managed 20+ integration partners with Go/Java pipelines; containerized a legacy backend, reducing maintenance costs by up to 50%.
+skills:
+  - label: AI Engineering
+    items: MCP, agentic workflows, LLM evaluation, benchmark design, automated grading, adversarial testing
+  - label: Languages & Frameworks
+    items: Go, Java, TypeScript/JavaScript, Rust, Dart/Flutter, Node.js, Vue 3
+  - label: Backend & Cloud
+    items: PostgreSQL (RLS), gRPC/Protobuf, GraphQL, REST, Docker, AWS, Google Cloud, Pub/Sub, Git, CI/CD
+  - label: Spoken Languages
+    items: English (fluent), Italian (native)
 education:
   - year: 1993--1996
     subject: Bachelor Degree in Computer Science and Automation Engineering
-    institute: "\"La Sapienza\" University of Rome"
-
-# Spoken (human) languages
-spoken_languages:
-  - English (fluent)
-  - Italian (native)
-
-# Technical skills
-skills:
-  ai_engineering:
-    - Model Context Protocol (MCP)
-    - agentic workflows
-    - LLM evaluation
-    - benchmark design
-    - automated grading
-    - adversarial testing
-  languages:
-    - C
-    - C++
-    - Objective C
-    - Java
-    - Go
-    - Rust
-    - Dart
-    - JavaScript/TypeScript
-  frameworks:
-    - Vue 3
-    - React Native
-    - Flutter
-    - Node.js
-    - JAX-WS
-  databases:
-    - PostgreSQL (RLS)
-    - MySQL
-    - SQLite
-  apis:
-    - gRPC
-    - Protocol Buffers
-    - GraphQL
-    - PostGraphile
-    - REST
-    - WebSockets
-    - SOAP (WSDL, XSD)
-    - JSON
-    - XML
-  blockchain:
-    - Solana
-    - Anchor
-  tools:
-    - Docker
-    - Git
-    - Bash
-    - Jenkins
-    - Maven
-    - Xcode
-    - VS Code
-    - Eclipse
-  platforms:
-    - macOS
-    - Linux
-  cloud:
-    - AWS
-    - Google Cloud Platform
-    - Pub/Sub
-    - Microservices architectures
-
-projects:
-  - title: "Botify"
-    url: https://500nits.com/botify-agent
-    description:
-      - "Built a self-hosted TypeScript bridge between Telegram and repository-based AI agents, preserving access to project files, instructions, tools and working directories."
-      - "Implemented persistent per-chat sessions, multimodal input, local Whisper transcription, PostgreSQLbacked memory, deployment controls and extensible transport and AI-provider boundaries."
-  - title: "Infinite Adventure"
-    url: https://github.com/edoardoc/infinite-adventure
-    description:
-      - "Built an on-chain exploration and collection game on Solana as the final project of the Encode Club × Solana Rust Bootcamp (supported by the Solana Foundation, Q1 2025): a Rust/Anchor program generating the game map on the fly as players explore, with movement and item collection executed as on-chain transactions."
-      - "Built the accompanying TypeScript client: account initialization, transaction flow and live state readback of the growing map."
-  - title: "Doodle Tag — Collaborative Drawing"
-    url: https://doodletag.500nits.com
-    description:
-      - "Built and released a Flutter collaborative drawing app for iOS and Android, using local Wi-Fi discovery and peer-to-peer synchronization without accounts or a remote server."
-      - "Implemented concurrent drawing, independent undo histories, pan and zoom, event replay, high-resolution PNG export, MP4 rendering, custom drawing tools, automated testing and store deployment."
-  - title: "Task for Spaces"
-    url: https://task.500nits.com
-    description:
-      - "Built and shipped a native macOS menu-bar utility in Objective-C, accepted on the Mac App Store: attaches meaningful names to Mission Control Spaces and shows where you are at every switch."
-      - "Implemented stable Space identity tracking across Mission Control reorders, multi-display splash overlays, a sandboxed plain-text configuration format and opt-in launch-at-login."
-  - title: "Rport (RealVNC)"
-    url: https://github.com/openrport/openrport
-    description:
-      - "Enhanced the Go backend and Vue 3 frontend through API upgrades, new endpoint features, unit testing, database migrations and GitHub Actions CI/CD."
-      - "Authored comprehensive OpenAPI documentation and collaborated on SaaS architecture design."
-
-# Settings
-mainfont: "Computer Modern Sans"
-fontsize: 10pt
+    institute: '“La Sapienza” University of Rome'
+fontsize: 11pt
 lang: british
-geometry: a4paper, left=15mm, right=20mm, top=25mm, bottom=15mm, marginparwidth=12mm, marginparsep=0mm
+geometry: a4paper, left=13mm, right=13mm, top=10mm, bottom=12mm
 ---
