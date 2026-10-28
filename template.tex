@@ -1,161 +1,89 @@
 %!TEX TS-program = xelatex
 %!TEX encoding = UTF-8 Unicode
-
-\documentclass[$fontsize$, a4paper]{article}
-
-% LAYOUT
-%--------------------------------
-% Margins
-\usepackage{geometry} 
+\documentclass[$fontsize$,a4paper]{article}
+\usepackage{geometry}
 \geometry{$geometry$}
-
-% Do not indent paragraphs
-\setlength\parindent{0in}
-
-% Enable multicolumns
-\usepackage{multicol}
-\setlength{\columnsep}{-3.5cm}
-
-% Suppress page numbers
+\setlength\parindent{0pt}
+\setlength\emergencystretch{2em}
 \pagenumbering{gobble}
-
-% Header & Footer
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont[Path=fonts/,Extension=.ttf,BoldFont=Raleway-Medium]{Raleway-Medium}
+\usepackage{polyglossia}
+\setmainlanguage{$lang$}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{sectsty}
+\sectionfont{\normalfont\Large}
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\textbf{$name$}}
-\fancyhead[R]{\small%
-  $for(address)$$address$$sep$ · $endfor$%
-  · $phone$%
-  $if(urls)$ · $for(urls)$\href{http://$urls$}{$urls$}$sep$ · $endfor$$endif$%
-}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0.4pt}
-\fancyfoot[C]{\scriptsize\textit{``Code is like humor. When you have to explain it, it's bad.''}}
-
-% Language setup for XeLaTeX
-%--------------------------------
-\usepackage{polyglossia}
-$if(lang)$
-\setmainlanguage{$lang$}
-$endif$
-
-% TYPOGRAPHY
-%--------------------------------
-\usepackage{fontspec} 
-% \usepackage{xunicode}  % removed to avoid ucs/Greek encoding errors
-% \usepackage{xltxtra} % removed: not present in pandoc/latex image
-% converts LaTeX specials (quotes, dashes etc.) to Unicode
-\defaultfontfeatures{Mapping=tex-text}
-\IfFontExistsTF{Terminus (TTF)}{%
-  \setmainfont [Ligatures={Common}, Numbers={OldStyle}]{Terminus (TTF)}%
-}{%
-  \setmainfont [Ligatures={Common}, Numbers={OldStyle}]{$mainfont$}%
-}
-% Cool ampersand (fallback if Terminus missing)
-\IfFontExistsTF{Terminus (TTF)}{%
-  \newcommand{\amper}{{\fontspec[Scale=.95]{Terminus (TTF)}\selectfont\itshape\&}}%
-}{%
-  \newcommand{\amper}{{\fontspec[Scale=.95]{$mainfont$}\selectfont\itshape\&}}%
-}
-
-% MARGIN NOTES
-%--------------------------------
-\usepackage{marginnote}
-\newcommand{\note}[1]{\marginnote{\scriptsize #1}}
-\renewcommand*{\raggedleftmarginnote}{}
-\setlength{\marginparsep}{7pt}
-\reversemarginpar
-
-% HEADINGS
-%--------------------------------
-\usepackage{sectsty} 
-% Removed ulem: not needed
-% \usepackage[normalem]{ulem}  % removed: not needed
-\sectionfont{\rmfamily\mdseries} 
-\subsectionfont{\rmfamily\mdseries\scshape\normalsize} 
-\subsubsectionfont{\rmfamily\bfseries\upshape\normalsize} 
-
-% PDF SETUP
-%--------------------------------
+\fancyfoot[C]{\scriptsize ``The best line of code is the one you don't write. - Paul Hegarty''}
 \usepackage{hyperref}
-\hypersetup
-{
-  pdfauthor={$name$},
-  pdfsubject={$name$'s CV},
-  pdftitle={$name$'s CV},
-  colorlinks, breaklinks, xetex, bookmarks,
-  filecolor=black,
-  urlcolor=[rgb]{0.117,0.682,0.858},
-  linkcolor=[rgb]{0.117,0.682,0.858},
-  linkcolor=[rgb]{0.117,0.682,0.858},
-  citecolor=[rgb]{0.117,0.682,0.858}
-}
-
-% DOCUMENT
-%--------------------------------
+\hypersetup{pdfauthor={$name$},pdftitle={$name$'s CV},pdfsubject={$name$'s CV},
+  colorlinks=true,urlcolor=[rgb]{0.117,0.682,0.858},linkcolor=black}
+\setlist[itemize]{leftmargin=5mm,label=\textbullet,itemsep=7pt,parsep=0pt,topsep=10pt}
 \begin{document}
-
-{\LARGE $name$}\\[.2cm]
-
-$if(urls)$
-\begin{multicols}{2}
-$endif$
-
-$for(address)$
-$address$\\
+{\LARGE $name$}\par
+\vspace{20pt}
+\begin{minipage}[t]{0.43\textwidth}
+$for(address)$$address$\\
+$endfor$$phone$\\
+\href{mailto:$email$}{$email$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\textwidth}
+\raggedleft
+$for(urls)$\href{https://$urls$}{$urls$}$sep$\\
 $endfor$
-
-\vspace{-10pt}
-
-$phone$\\
-\href{mailto:$email$}{$email$}\\
-
-
-$if(urls)$
-\columnbreak
-
-$for(urls)$
-\href{http://$urls$}{$urls$}\\
-$endfor$
-\end{multicols}
-$endif$
-
-\vspace{30pt}
-
-$if(intro)$
-$intro$
-$endif$
-
-\section*{Languages, Tools, APIs}
-$if(languages)$
-\noindent{\small%
-$for(languages)$$languages$$sep$, $endfor$
-}%
-$endif$
-
-% \vfill
-
-\vspace{25pt}
-
+\end{minipage}
+\par\vspace{18pt}
+{\small $intro$\par}
+\vspace{18pt}
+Spoken Languages: $for(spoken_languages)$$spoken_languages$$sep$, $endfor$
+\par\vspace{14pt}
+\section*{Technical Skills}
+$if(skills.ai_engineering)$AI Engineering: $for(skills.ai_engineering)$$skills.ai_engineering$$sep$, $endfor$\\[6pt]$endif$
+Languages: $for(skills.languages)$$skills.languages$$sep$, $endfor$\\[6pt]
+Frameworks: $for(skills.frameworks)$$skills.frameworks$$sep$, $endfor$\\[6pt]
+Databases: $for(skills.databases)$$skills.databases$$sep$, $endfor$\\[6pt]
+APIs: $for(skills.apis)$$skills.apis$$sep$, $endfor$\\[6pt]
+$if(skills.blockchain)$Blockchain: $for(skills.blockchain)$$skills.blockchain$$sep$, $endfor$\\[6pt]$endif$
+Tools: $for(skills.tools)$$skills.tools$$sep$, $endfor$\\[6pt]
+Platforms: $for(skills.platforms)$$skills.platforms$$sep$, $endfor$\\[6pt]
+Cloud: $for(skills.cloud)$$skills.cloud$$sep$, $endfor$
+\par\vspace{20pt}
 \section*{Experience}
-\noindent
 $for(experience)$
-\note{$experience.years$}\textsc{$experience.employer$}\\
-\emph{$experience.job$}\\
-  $for(experience.description)$
-  $experience.description$\\
-  $endfor$[.2cm]
+\Needspace{6\baselineskip}
+{\large $experience.job$} $experience.employer$\hfill{\small $experience.years$}\par
+\begin{itemize}
+$for(experience.description)$
+\item $experience.description$
 $endfor$
-
-$if(education)$
-\section*{Education}
-\noindent
-$for(education)$
-\note{$education.year$}\textbf{$education.subject$}$if(education.degree)$, $education.degree$$endif$\\
-\emph{$education.institute$}$if(education.city)$, $education.city$$endif$\\[.2cm]
+\end{itemize}
+\vspace{8pt}
+$endfor$
+$if(projects)$
+\section*{Projects}
+$for(projects)$
+\Needspace{6\baselineskip}
+$projects.title$ --- \href{$projects.url$}{\color{black}$projects.url$}\par
+\begin{itemize}[itemsep=2pt]
+$for(projects.description)$
+\item $projects.description$
+$endfor$
+\end{itemize}
+\vspace{8pt}
 $endfor$
 $endif$
-
-
+$if(education)$
+\Needspace{7\baselineskip}
+\section*{Education}
+$for(education)$
+$education.year$\\
+$education.subject$ --- $education.institute$\par
+$endfor$
+$endif$
 \end{document}
