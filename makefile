@@ -1,7 +1,7 @@
 # Makefile
 
 TEX = pandoc
-src = template.tex details.yml
+src = template.tex details.yml $(wildcard assets/*)
 FLAGS = --pdf-engine=xelatex
 
 # Define the image name
@@ -14,7 +14,7 @@ WATCH_FILES = $(src) $(wildcard *.tex)
 
 # build the output PDF directly on the host (if pandoc is installed)
 output.pdf : $(src)
-	$(TEX) $(filter-out $<,$^ ) -o $@ --template=$< $(FLAGS) --verbose
+	$(TEX) details.yml -o $@ --template=template.tex $(FLAGS) --verbose
 
 clean : ## clean generated files
 	rm -f output.pdf

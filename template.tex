@@ -4,6 +4,7 @@
 \usepackage{geometry}
 \geometry{$geometry$}
 \usepackage{fontspec}
+\usepackage{graphicx}
 \IfFontExistsTF{Helvetica}{\setmainfont{Helvetica}}{\setmainfont{TeX Gyre Heros}}
 \usepackage{polyglossia}
 \setmainlanguage{$lang$}
@@ -28,15 +29,15 @@
 \begin{document}
 \begin{center}
 {\fontsize{19}{22}\selectfont\color{heading}$name$}\\[3pt]
-{\color{contact}$phone$\enspace\textperiodcentered\enspace\href{mailto:$email$}{\color{contact}$email$}\enspace\textperiodcentered\enspace $address$}\\[2pt]
-{\small $for(urls)$\href{https://$urls$}{$urls$}$sep$\enspace\textperiodcentered\enspace$endfor$}
+{\color{contact}$phone$$if(phone_alt)$\enspace\textperiodcentered\enspace $phone_alt$$endif$\enspace\textperiodcentered\enspace\href{mailto:$email$}{\color{contact}$email$}\enspace\textperiodcentered\enspace $address$}\\[2pt]
+{\small $for(urls)$\href{$urls.href$}{$if(urls.icon)$\raisebox{-1.5pt}{\includegraphics[height=10pt]{$urls.icon$}}\hspace{3pt}$endif$$urls.label$}$sep$\enspace\textperiodcentered\enspace$endfor$}
 \end{center}
 \vspace{-3pt}
 \textbf{$intro$}
 \section*{Experience}
 $for(experience)$
 \Needspace{4\baselineskip}
-\begin{tabularx}{\textwidth}{@{}X >{\centering\arraybackslash}p{0.23\textwidth} r@{}}
+\begin{tabularx}{\textwidth}{@{}X >{\raggedleft\arraybackslash}p{0.29\textwidth} >{\raggedleft\arraybackslash}p{0.25\textwidth}@{}}
 \textbf{$experience.job$} & \textbf{$experience.employer$} & \textbf{$experience.years$}
 \end{tabularx}
 \begin{itemize}
@@ -44,7 +45,7 @@ $for(experience.description)$
 \item $experience.description$
 $endfor$
 \end{itemize}
-\vspace{3pt}
+$sep$\vspace{3mm}
 $endfor$
 \section*{Skills}
 $for(skills)$
