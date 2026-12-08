@@ -1,0 +1,59 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\documentclass[$fontsize$,a4paper]{article}
+\usepackage{geometry}
+\geometry{$geometry$}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\IfFontExistsTF{Helvetica}{\setmainfont{Helvetica}}{\setmainfont{TeX Gyre Heros}}
+\usepackage{polyglossia}
+\setmainlanguage{$lang$}
+\usepackage{xcolor}
+\definecolor{heading}{HTML}{104A8E}
+\definecolor{contact}{HTML}{6684B2}
+\definecolor{ruleblue}{HTML}{BDD4F5}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={$name$},pdftitle={$name$'s CV},pdfsubject={One-page CV},
+  colorlinks=true,urlcolor=heading,linkcolor=heading}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\setlength\emergencystretch{2em}
+\titleformat{\section}{\large\color{heading}}{}{0pt}{}[\vspace{-2pt}{\color{ruleblue}\titlerule[1pt]}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\setlist[itemize]{leftmargin=4mm,label=\raisebox{.2ex}{\tiny\(\blacksquare\)},itemsep=2pt,parsep=0pt,topsep=3pt,partopsep=0pt}
+\begin{document}
+\begin{center}
+{\fontsize{19}{22}\selectfont\color{heading}$name$}\\[3pt]
+{\color{contact}$phone$$if(phone_alt)$\enspace\textperiodcentered\enspace $phone_alt$$endif$\enspace\textperiodcentered\enspace\href{mailto:$email$}{\color{contact}$email$}\enspace\textperiodcentered\enspace $address$}\\[2pt]
+{\small $for(urls)$\href{$urls.href$}{$if(urls.icon)$\raisebox{-1.5pt}{\includegraphics[height=10pt]{$urls.icon$}}\hspace{3pt}$endif$$urls.label$}$sep$\enspace\textperiodcentered\enspace$endfor$}
+\end{center}
+\vspace{-3pt}
+\textbf{$intro$}
+\section*{Experience}
+$for(experience)$
+\Needspace{4\baselineskip}
+\begin{tabularx}{\textwidth}{@{}X >{\raggedleft\arraybackslash}p{0.29\textwidth} >{\raggedleft\arraybackslash}p{0.25\textwidth}@{}}
+\textbf{$experience.job$} & \textbf{$experience.employer$} & \textbf{$experience.years$}
+\end{tabularx}
+\begin{itemize}
+$for(experience.description)$
+\item $experience.description$
+$endfor$
+\end{itemize}
+$sep$\vspace{3mm}
+$endfor$
+\section*{Skills}
+$for(skills)$
+\textbf{$skills.label$:} $skills.items$\par\vspace{2pt}
+$endfor$
+\section*{Education}
+$for(education)$
+\textbf{$education.institute$}\hfill\textbf{$education.year$}\\[2pt]
+$education.subject$
+$endfor$
+\end{document}

@@ -13,10 +13,16 @@ CHECK_FLAG = --lua-filter=$(CHECK_FILTER)
 # Define the image name
 IMAGE = cv-builder
 
+# Where versioned release PDFs are written
+OUT_DIR ?= $(HOME)/Desktop
+
 # Files to watch for the entr command
 WATCH_FILES = $(src) $(wildcard *.tex)
 
-.PHONY: check clean docker docker-image watch-docker
+.PHONY: check clean docker docker-image versions watch-docker
+
+versions: ## build edcv<X>.pdf and edcv<X>1.pdf into OUT_DIR (default ~/Desktop)
+	OUT_DIR="$(OUT_DIR)" ./scripts/build-versions.sh
 
 check: ## verify that every content section is rendered
 	$(TEX) $(INPUT) --from=markdown --to=native --output=/dev/null $(CHECK_FLAG)

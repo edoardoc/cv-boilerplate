@@ -1,0 +1,68 @@
+---
+name: Edoardo Ceccarelli
+address: Athens, Greece
+phone: "+30 6948638319"
+phone_alt: "+39 339 7353989"
+email: ridleys@gmail.com
+urls:
+  - label: 500nits
+    href: https://500nits.com
+    icon: assets/500nits-favicon.png
+  - label: GitHub
+    href: https://github.com/edoardoc
+  - label: LinkedIn
+    href: https://linkedin.com/in/edoardoc
+  - label: Stack Overflow
+    href: https://stackoverflow.com/users/436085/edoardo
+intro: Software Engineer with experience in backend and mobile development, now building MCP tooling and evaluations for AI coding agents. Core expertise in Go, PostgreSQL and cloud-native systems.
+experience:
+  - years: Aug 2026--Present
+    employer: micro1
+    job: AI Engineering Contractor
+    description:
+      - Created reproducible UI bug scenarios with deterministic rendering and screen recordings, and developed evaluation tasks from real repository issues with reference solutions and automated verification.
+      - Built MCP services and Docker environments giving AI agents access to configuration, deployment state and policies.
+      - Wrote regression tests and reviewed agent attempts to find incomplete fixes and improve task reliability.
+  - years: May 2024--Jul 2025
+    employer: Cegeka
+    job: Senior Golang Engineer
+    description:
+      - Delivered Go microservices, PostgreSQL data models and Pub/Sub workflows on Google Cloud, integrating Auth0, gRPC and Vue frontends for fine-grained authorization.
+      - Designed WASM-based OPA middleware achieving ~3× faster policy evaluation; built reusable Go scaffolding, AWS identity services and CI tooling during a Biostrand engagement.
+      - Evaluated PostgreSQL JSONB and relational modelling for hierarchical authorization data; delivered organization management features across gRPC services and Vue frontends.
+  - years: Oct 2022--Jul 2023
+    employer: RealVNC
+    job: Full Stack Software Engineer
+    description:
+      - Developed Rport's Go backend and Vue 3 frontend, delivering API features, database migrations, OpenAPI documentation and GitHub Actions CI; contributed to SaaS architecture and a signed Windows MSI installer with upgrade, rollback and uninstall support.
+  - years: Aug 2021--Aug 2022
+    employer: Learnlight
+    job: Senior Software Engineer
+    description:
+      - Built PostgreSQL PL/pgSQL synchronization with Row-Level Security and PostGraphile APIs, alongside a Node.js/GraphQL B2B analytics platform; delivered features and managed Jenkins deployments.
+      - Created a cloud-native sandbox for feature development, slow-query analysis and performance testing.
+  - years: …2006--May 2021
+    employer: PortaPortese / Freelance
+    job: Full Stack Engineer
+    description:
+      - Built Flutter mobile apps for iOS/Android from Figma specifications; delivered a Dockerized chatbot stack using Node.js, Go/gRPC and PostgreSQL for two clients.
+      - Managed 20+ integration partners with Go/Java pipelines; containerized a legacy backend, reducing maintenance costs by up to 50%.
+      - Developed a JAX-WS API layer serving websites, mobile apps and integration partners through REST and SOAP.
+      - Built a classified media platform serving 900,000 monthly users (~50M page views) and PostgreSQL replication supporting 200,000+ concurrent sessions.
+skills:
+  - label: AI Engineering
+    items: Model Context Protocol (MCP), agentic workflows, LLM evaluation, benchmark design, automated grading, adversarial testing
+  - label: Languages & Frameworks
+    items: Go, Java, TypeScript/JavaScript, Rust, Dart/Flutter, Node.js, Vue 3
+  - label: Backend & Cloud
+    items: PostgreSQL (RLS), MySQL, SQLite, gRPC/Protobuf, GraphQL, REST, Docker, AWS, Google Cloud, Pub/Sub, Git, CI/CD
+  - label: Spoken Languages
+    items: English (fluent), Italian (native)
+education:
+  - year: 1993--1996
+    subject: Bachelor Degree in Computer Science and Automation Engineering
+    institute: '“La Sapienza” University of Rome'
+fontsize: 11pt
+lang: british
+geometry: a4paper, left=13mm, right=13mm, top=10mm, bottom=12mm
+---

@@ -16,6 +16,13 @@ intro: |
   I learn quickly, enjoy understanding how systems really work, and like building useful software with people who care about what they are making
 
 experience:
+  - years: Aug 2026--Present
+    employer: micro1
+    job: AI Engineering Contractor
+    description:
+      - "Created reproducible UI bug scenarios with deterministic rendering and screen recordings, and developed evaluation tasks from real repository issues with reference solutions and automated verification"
+      - "Built MCP services and Docker environments giving AI agents access to configuration, deployment state and policies"
+      - "Wrote regression tests and reviewed agent attempts to find incomplete fixes and improve task reliability"
   - years: May 2024--Jul 2025
     employer: Cegeka
     job: Senior Golang Engineer
